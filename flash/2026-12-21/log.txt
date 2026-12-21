@@ -1,1 +1,2 @@
 1004 | story | P2 | Adani Enterprises falls
+1104 | story | P2 | PSU banks lead decline
