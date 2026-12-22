@@ -1,2 +1,3 @@
 1004 | story | P2 | Sensex, Nifty lower
 1004 | story | P2 | FIIs net sold Monday
+1404 | feed | P1 | Sensex, Nifty fall over 1%
