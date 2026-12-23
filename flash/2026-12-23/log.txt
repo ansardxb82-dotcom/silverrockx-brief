@@ -2,3 +2,4 @@
 0904 | story | P2 | FIIs net sold Tuesday
 1104 | story | P2 | Maruti flags output hit
 1204 | story | P2 | Vedanta Al. buyback
+1304 | story | P2 | Rupee slips for 6th day
