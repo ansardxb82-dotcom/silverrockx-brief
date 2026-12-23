@@ -1,2 +1,3 @@
 0904 | feed | P1 | SEBI board approves new rules
 0904 | story | P2 | FIIs net sold Tuesday
+1104 | story | P2 | Maruti flags output hit
