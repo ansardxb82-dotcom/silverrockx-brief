@@ -1,1 +1,2 @@
 0904 | feed | P1 | SEBI board approves new rules
+0904b | story | P2 | FIIs net sold Tuesday
