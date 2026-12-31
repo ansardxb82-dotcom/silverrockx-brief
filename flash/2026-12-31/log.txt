@@ -1,1 +1,2 @@
 1004 | feed | P1 | Brent rises on Houthi strikes
+1004 | story | P2 | Fed minutes released
