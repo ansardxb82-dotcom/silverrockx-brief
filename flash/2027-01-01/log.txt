@@ -1,3 +1,4 @@
 1004 | feed | P1 | Sensex, Nifty open lower
 1204 | story | P2 | Eicher Dec sales up 46%
 1404 | story | P2 | Dec GST up 24%
+1504 | story | P2 | Maruti sales down 19%
