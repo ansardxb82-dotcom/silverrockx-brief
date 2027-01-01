@@ -1,1 +1,2 @@
 1004 | feed | P1 | Sensex, Nifty open lower
+1204 | story | P2 | Eicher Dec sales up 46%
